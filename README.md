@@ -3,18 +3,6 @@
 🎓 High School Student | 🏆 Competitive Programmer | 💻 Web Developer  
 
 ---
-
-## 🥇 Key Achievements
-- 🥉 Silver Medal — **HKICO 2023**  
-
----
-
-## 📊 Quick Stats  
-![LeetCode Stats](https://leetcard.jacoblin.cool/ToanTrinhHuuPhuc?theme=light&font=Convergence&ext=heatmap)  
-
-
----
-
 ## 🌍 Connect With Me  
 - [LeetCode](https://leetcode.com/ToanTrinhHuuPhuc)  
 - [GitHub](https://github.com/Toandepzai11)  
